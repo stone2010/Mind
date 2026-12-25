@@ -40,5 +40,5 @@
     "typescript": "^5.8.3",
     "vite": "^6.3.5"
   },
-  "license": "LicenseRef-MITNC-1.0"
+  "license": "Apache-2.0"
 }
